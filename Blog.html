@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoHero Blog – مدونة البيئة</title>
+    <link rel="stylesheet" href="../css/Blog.css"> 
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    </head>
+
+<body id="main-body">
+
+    <header class="site-header">
+        <nav class="navbar"> 
+            <div class="logo">
+                <i class="fa-solid fa-leaf"></i> 
+                <span>EcoHero</span>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html">الرئيسية</a>
+                <a href="learn.html">التعلم</a>
+                <a href="Action-lab.html">مختبر العمل</a>
+                <a href="quiz.html">الاختبار</a>
+                <a href="Challenges.html">التحديات البيئية</a>
+                <a href="blog.html" class="active">المدونة</a>
+            </nav>
+        </nav>
+    </header>
+
+    <main class="section">
+
+        <section class="hero-blog">
+            <h1 class="hero-title">مدونة EcoHero – اكتشف أخبار البيئة وأفكار مبتكرة 💡</h1>
+            <p class="hero-text">في مدونتنا، ستجد مقالات ممتعة ومفيدة عن حماية كوكبنا. ابدأ القراءة الآن وشارك أصدقاءك معلوماتك الجديدة!</p>
+            
+            <div class="hero-content-flex">
+                <div>
+                    <a href="#featured" class="btn-discover">اقرأ مقال اليوم المميز</a>
+                </div>
+                <img class="eco-character" src="../img/eco.jpeg" alt="EcoHero Character"> 
+            </div>
+
+            <div id="eco-bubble">
+                <i class="ri-lightbulb-flash-line"></i> شاركنا أفكارك البيئية وكن كاتباً!
+            </div>
+        </section>
+
+        <section id="featured" class="featured-article" data-category="tree-planting">
+            <div class="article-content">
+                <img src="../img/tree.webp" alt="صورة مقال مميز عن الأشجار" class="featured-img">
+                <div class="featured-info">
+                    <h2 class="featured-title section-title">🌳 كيف تزرع شجرة صغيرة وتعتني بها؟ دليل EcoHero</h2>
+                    
+                    <div class="post-meta featured-meta">
+                        <span class="meta-date"><i class="ri-calendar-line"></i> 10 ديسمبر 2025</span>
+                        <span class="meta-author"><i class="ri-user-smile-line"></i> فريق EcoHero</span>
+                        <span class="meta-category tree-planting">زراعة الأشجار</span>
+                    </div>
+
+                    <p class="featured-excerpt">هل فكرت يوماً في زراعة شجرتك الخاصة؟ إنه نشاط ممتع ومسؤولية كبيرة تجاه بيئتنا. تعرف على الخطوات البسيطة لتبدأ الآن!</p>
+                    <a href="#" class="btn-read-more" data-action="open-modal" data-article-id="1">اقرأ المزيد الآن <i class="ri-arrow-left-line"></i></a>
+                </div>
+            </div>
+        </section>
+        
+        <section class="blog-filters">
+            <h2 class="section-title">استكشف مواضيعنا</h2>
+            <ul class="filters-list">
+                <li class="filter-item active" data-filter-name="all">الكل</li>
+                <li class="filter-item" data-filter-name="recycling">إعادة التدوير</li>
+                <li class="filter-item" data-filter-name="energy-saving">توفير الطاقة</li>
+                <li class="filter-item" data-filter-name="tree-planting">الأشجار والزراعة</li>
+                <li class="filter-item" data-filter-name="water-saving">المياه النظيفة</li>
+                <li class="filter-item" data-filter-name="animals">الحيوانات</li>
+            </ul>
+        </section>
+        
+        <section class="blog-posts">
+            <h2 class="section-title">أحدث المقالات</h2>
+            <div class="blog-grid">
+
+                <div class="blog-card" data-category="recycling">
+                    <img class="blog-img" src="../img/floweeer.jpg" alt="إعادة تدوير البلاستيك">
+                    <div class="post-meta">
+                        <span class="meta-date"><i class="ri-calendar-line"></i> 15 ديسمبر 2025</span>
+                        <span class="meta-author"><i class="ri-user-smile-line"></i> سارة (12 سنة)</span>
+                        <span class="meta-category recycling">إعادة تدوير</span>
+                    </div>
+                    <h3 class="blog-title">كيف نحول زجاجة بلاستيكية إلى لعبة ممتعة؟</h3>
+                    <p class="blog-excerpt">تعلم طريقة مبتكرة لتقليل النفايات وإعادة استخدام البلاستيك بدلاً من رميه في سلة المهملات.</p>
+                    <a href="#" class="btn-read-more" data-action="open-modal" data-article-id="2">قراءة المزيد <i class="ri-arrow-left-line"></i></a>
+                </div>
+
+                <div class="blog-card" data-category="water-saving">
+                    <img class="blog-img" src="../img/waste.webp" alt="توفير المياه">
+                    <div class="post-meta">
+                        <span class="meta-date"><i class="ri-calendar-line"></i> 11 ديسمبر 2025</span>
+                        <span class="meta-author"><i class="ri-user-smile-line"></i> أحمد (10 سنوات)</span>
+                        <span class="meta-category water-saving">توفير المياه</span>
+                    </div>
+                    <h3 class="blog-title">3 عادات بسيطة لتوفير المياه في المنزل</h3>
+                    <p class="blog-excerpt">المياه كنز ثمين! إليك أهم ثلاث خطوات يمكنك القيام بها اليوم لتقليل استهلاكك المائي وحماية هذا المورد.</p>
+                    <a href="#" class="btn-read-more" data-action="open-modal" data-article-id="3">قراءة المزيد <i class="ri-arrow-left-line"></i></a>
+                </div>
+
+                <div class="blog-card" data-category="tree-planting">
+                    <img class="blog-img" src="../img/plant cycle.webp" alt="عملية البناء الضوئي">
+                    <div class="post-meta">
+                        <span class="meta-date"><i class="ri-calendar-line"></i> 05 ديسمبر 2025</span>
+                        <span class="meta-author"><i class="ri-user-smile-line"></i> فريق EcoHero</span>
+                        <span class="meta-category tree-planting">الزراعة</span>
+                    </div>
+                    <h3 class="blog-title">سر الأشجار الخارق: كيف تصنع لنا الهواء النظيف؟</h3>
+                    <p class="blog-excerpt">تعرف على عملية البناء الضوئي الساحرة التي تقوم بها الأشجار لتحويل ثاني أكسيد الكربون إلى أكسجين نقي!</p>
+                    <a href="#" class="btn-read-more" data-action="open-modal" data-article-id="6">قراءة المزيد <i class="ri-arrow-left-line"></i></a>
+                </div>
+
+                <div class="blog-card" data-category="energy-saving">
+                    <img class="blog-img" src="../img/green energy.webp" alt="الطاقة الشمسية">
+                    <div class="post-meta">
+                        <span class="meta-date"><i class="ri-calendar-line"></i> 01 ديسمبر 2025</span>
+                        <span class="meta-author"><i class="ri-user-smile-line"></i> نور (14 سنة)</span>
+                        <span class="meta-category energy-saving">توفير الطاقة</span>
+                    </div>
+                    <h3 class="blog-title">ما هي الطاقة الشمسية وكيف تعمل؟</h3>
+                    <p class="blog-excerpt">اكتشف قوة الشمس وطريقة استخدامها لإنتاج طاقة نظيفة دون تلويث البيئة. معلومات مبسطة ومناسبة للأبطال الصغار!</p>
+                    <a href="#" class="btn-read-more" data-action="open-modal" data-article-id="4">قراءة المزيد <i class="ri-arrow-left-line"></i></a>
+                </div>
+                
+                <div class="blog-card" data-category="animals">
+                    <img class="blog-img" src="../img/animal save.jpg" alt="حماية الحيوانات">
+                    <div class="post-meta">
+                        <span class="meta-date"><i class="ri-calendar-line"></i> 25 نوفمبر 2025</span>
+                        <span class="meta-author"><i class="ri-user-smile-line"></i> خالد (11 سنة)</span>
+                        <span class="meta-category animals">الحيوانات</span>
+                    </div>
+                    <h3 class="blog-title">كيف نصبح أصدقاء للحيوانات المهددة بالانقراض؟</h3>
+                    <p class="blog-excerpt">تعرّف على الحيوانات اللطيفة التي تحتاج مساعدتنا وكيف يمكن لأصغر بطل بيئي أن يحدث فرقاً كبيراً في حياتها.</p>
+                    <a href="#" class="btn-read-more" data-action="open-modal" data-article-id="5">قراءة المزيد <i class="ri-arrow-left-line"></i></a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="cta-blog cta">
+            <h2 class="cta-title">هل أنت مستعد لكي تصبح بطلاً بيئياً؟ 💪</h2>
+            <p class="cta-text">اكتشف مئات الأفكار الإبداعية والخطوات العملية لتبدأ مشروعك البيئي الأول وتحدث فرقاً حقيقياً اليوم.</p>
+            <a href="Action-lab.html" class="btn-submit-post cta-btn">اكتشف أفكار المشاريع الآن</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-links-grid">
+            <div class="footer-col">
+                <h3>استكشف</h3>
+                <ul>
+                    <li><a href="games.html">الألعاب البيئية</a></li>
+                    <li><a href="gallery.html">معرض المشاريع</a></li>
+                    <li><a href="Tips-Habits.html">نصائح وعادات</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>المزيد</h3>
+                <ul>
+                    <li><a href="blog.html">المدونة</a></li>
+                    <li><a href="resources.html">الموارد والمراجع</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                </ul>
+            </div>
+        </div>
+        <ul class="social-links">
+            <li><a href="#"><span>📘</span> Facebook</a></li>
+            <li><a href="#"><span>📸</span> Instagram</a></li>
+            <li><a href="#"><span>▶️</span> YouTube</a></li>
+        </ul>
+        <p class="footer-text">© 2025 EcoHero – بطل البيئة</p>
+    </footer>
+
+    <div id="article-modal" class="article-modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-body">
+                <h3 id="modal-title" class="modal-title">عنوان المقال</h3>
+                <img id="modal-img" class="modal-img" src="" alt="صورة المقال">
+                <p id="modal-full-text" class="modal-full-text">النص الكامل والمعلومات المفيدة...</p>
+                <a href="#" class="btn-modal-action cta-btn">ابدأ تحدي هذا المقال!</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/Blog.js"></script>
+</body>
+</html>

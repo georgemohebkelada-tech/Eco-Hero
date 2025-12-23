@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoHero – الألعاب البيئية</title>
+    <link rel="stylesheet" href="../css/Games.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body id="main-body">
+
+    <header class="site-header">
+        <nav class="navbar"> 
+            <div class="logo">
+                <i class="fa-solid fa-leaf"></i> 
+                <span>EcoHero</span>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html">الرئيسية</a>
+                <a href="learn.html">التعلم</a>
+                <a href="Action-lab.html">مختبر العمل</a>
+                <a href="quiz.html">الاختبار</a>
+                <a href="Challenges.html">التحديات البيئية</a>
+                <a href="Games.html" class="active">الالعاب </a>
+            </nav>
+        </nav>
+    </header>
+
+    <section class="hero-games">
+        <h1 class="hero-title">العب وتعلّم: فرز البطل ♻️</h1>
+        <p class="hero-text">حان وقت تحدي إعادة التدوير! كن سريعاً وصنف النفايات لتنقذ كوكبنا.</p>
+        
+        <img class="eco-character" src="../img/eco.jpeg" alt="EcoHero Character">
+        
+        <div id="eco-bubble">هل أنت مستعد لإنقاذ الكوكب بأعلى سكور؟ 💪</div>
+    </section>
+
+    <section class="games-list">
+        <h2 class="section-title">تحدي فرز البطل</h2>
+        
+        <div class="games-grid" style="justify-content: center;">
+            
+            <div class="game-card" data-game-id="recycle" style="max-width: 400px;">
+                <img class="game-img" src="../img/eco-box.png" alt="لعبة إعادة التدوير">
+                <div class="card-content">
+                    <h3 class="game-title">فرز البطل <span class="tag-new">جديد</span></h3>
+                    <p class="game-desc">لعبة سرعة: رتّب النفايات في الصناديق الصحيحة (بلاستيك، ورق، زجاج) قبل فوات الأوان.</p>
+                    <a href="#" class="btn-start-game">ابدأ اللعب <i class="ri-arrow-left-line"></i></a>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+    
+    <section class="game-play-area">
+        
+        <div id="game-recycle" class="active-game-container" style="display:none;">
+            <h3 class="game-heading-active">🎮 فرز البطل: تحدي إعادة التدوير</h3>
+            <div class="game-content-simple">
+                <p><strong>مهمتك:</strong> عندما يظهر العنصر، اضغط على الصندوق المطابق قبل أن يختفي!</p>
+                <div class="score-display">
+                    النقاط: <span id="recycle-score">0</span> | الأخطاء: <span id="recycle-misses">0</span>
+                </div>
+                
+                <div id="recycling-zone">
+                    <div id="current-item-display">اضغط "ابدأ اللعب" للبدء...</div>
+                </div>
+
+                <div class="recycling-boxes">
+                    <div class="box plastic" data-type="plastic">البلاستيك (🔵)</div>
+                    <div class="box paper" data-type="paper">الورق (⚪)</div>
+                    <div class="box glass" data-type="glass">الزجاج (🟢)</div>
+                </div>
+                
+                <button class="btn-stop-game" data-game-id="recycle">إنهاء التحدي</button>
+            </div>
+        </div>
+        
+    </section>
+
+    <section class="game-scores">
+        <h2 class="section-title">🏆 لوحة الشرف: أفضل نتائج اللاعبين</h2>
+        
+        <div class="table-container">
+            <table class="scores-table">
+                <thead>
+                    <tr>
+                        <th>الترتيب</th>
+                        <th>اسم البطل</th>
+                        <th>اللعبة</th>
+                        <th>النتيجة</th>
+                        <th>التاريخ</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>سارة النجمة</td>
+                        <td>فرز البطل</td>
+                        <td>950</td>
+                        <td>2025-02-01</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>كريم الشجاع</td>
+                        <td>منقذ الشاطئ</td>
+                        <td>870</td>
+                        <td>2025-01-29</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>نورة البيئية</td>
+                        <td>مزرعة الأبطال</td>
+                        <td>790</td>
+                        <td>2025-02-10</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="cta-games cta">
+        <h2 class="cta-title">استمتعت باللعب؟ حوّل نقاطك لعمل حقيقي!</h2>
+        <p class="cta-text">انتقل لمختبر العمل لتطبيق العادات التي تعلمتها.</p>
+        <br><br>
+        <a class="btn-action-lab" href="Action-lab.html">انتقل لمختبر العمل الآن</a>
+    </section>
+
+    <footer>
+        <div class="footer-links-grid">
+            <div class="footer-col">
+                <h3>استكشف</h3>
+                <ul>
+                    <li><a href="games.html">الألعاب البيئية</a></li>
+                    <li><a href="gallery.html">معرض المشاريع</a></li>
+                    <li><a href="Tips-Habits.html">نصائح وعادات</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>المزيد</h3>
+                <ul>
+                    <li><a href="blog.html">المدونة</a></li>
+                    <li><a href="resources.html">الموارد والمراجع</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                </ul>
+            </div>
+        </div>
+        <ul class="social-links">
+            <li><a href="#"><span>📘</span> Facebook</a></li>
+            <li><a href="#"><span>📸</span> Instagram</a></li>
+            <li><a href="#"><span>▶️</span> YouTube</a></li>
+        </ul>
+        <p class="footer-text">© 2025 EcoHero – بطل البيئة</p>
+    </footer>
+
+    <script src="../js/Games.js"></script>
+
+</body>
+</html>

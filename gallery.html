@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏆 Gallery – معرض إبداعات الأبطال</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Saira:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../css/Gallery.css">
+</head>
+<body id="main-body">
+
+    <header class="site-header">
+        <nav class="navbar"> 
+            <div class="logo">
+                <i class="fa-solid fa-leaf"></i> 
+                <span>EcoHero</span>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html">الرئيسية</a>
+                <a href="learn.html">التعلم</a>
+                <a href="Action-lab.html">مختبر العمل</a>
+                <a href="quiz.html">الاختبار</a>
+                <a href="Challenges.html">التحديات البيئية</a>
+                <a href="gallery.html" class="active">المعرض</a>
+            </nav>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-gallery hero">
+            <h1 class="hero-title">معرض أبطال البيئة 🎨</h1>
+            <p class="hero-text">شوف إبداعات زمايلك، وشارك أعمالك الفنية في حماية كوكبنا!</p>
+            
+            <img class="eco-character" src="../img/eco-hero-character.png" alt="EcoHero">
+            <div id="eco-bubble"><i class="ri-heart-fill"></i> يالا نشوف إنجازات الأبطال الجامدة!</div>
+        </section>
+
+        <section class="gallery-upload section cta-box">
+            <h2 class="cta-title">🏆 أرسل عملك عشان يتعرض</h2>
+            <p class="cta-text">لو خلصت تحدي أو عمل فني، صوره وابعته دلوقتي عشان الكل يشوفه!</p>
+            <form class="upload-form">
+                <input type="text" id="child-name" placeholder="اسمك المبتكر" required>
+                <textarea id="child-description" placeholder="وصف سريع للعمل (إيه هو التحدي اللي عملته؟)" required></textarea>
+                <input type="file" id="child-image" accept="image/*,video/*" required>
+                <button type="submit" class="btn-submit">أرسل الابتكار<i class="ri-upload-cloud-2-fill"></i></button>
+            </form>
+            <p id="upload-feedback" class="submission-feedback"></p>
+        </section>
+
+        <section class="gallery-display section">
+            <h2 class="section-title">✨ إبداعات الأبطال الصغار</h2>
+            <div class="gallery-grid" id="gallery-grid">
+                
+                <div class="gallery-item">
+                    <img class="gallery-img" src="../img/game 2.jpg" alt="تحدي إعادة التدوير">
+                    <p class="child-name-display">البطل/ علي</p>
+                    <p class="child-description">صنع لعبة من علب الكرتون القديمة.</p>
+                </div>
+                <div class="gallery-item">
+                    <img class="gallery-img" src="../img/water draw.jpg" alt="تحدي توفير المياه">
+                    <p class="child-name-display">البطلة/ مريم</p>
+                    <p class="child-description">صورة رسمتها عن أهمية المية النظيفة.</p>
+                </div>
+            </div>
+            <button id="load-more-btn" class="btn-action-lab load-more-btn" style="display:none;">اعرض المزيد</button>
+        </section>
+        
+        </main>
+    <footer>
+        <div class="footer-links-grid">
+            <div class="footer-col">
+                <h3>استكشف</h3>
+                <ul>
+                    <li><a href="games.html">الألعاب البيئية</a></li>
+                    <li><a href="gallery.html">معرض المشاريع</a></li>
+                    <li><a href="Tips-Habits.html">نصائح وعادات</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>المزيد</h3>
+                <ul>
+                    <li><a href="blog.html">المدونة</a></li>
+                    <li><a href="resources.html">الموارد والمراجع</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                </ul>
+            </div>
+        </div>
+        <ul class="social-links">
+            <li><a href="#"><span>📘</span> Facebook</a></li>
+            <li><a href="#"><span>📸</span> Instagram</a></li>
+            <li><a href="#"><span>▶️</span> YouTube</a></li>
+        </ul>
+        <p class="footer-text">© 2025 EcoHero – بطل البيئة</p>
+    </footer>
+
+    <script src="../js/Gallery.js"></script>
+</body>
+</html>

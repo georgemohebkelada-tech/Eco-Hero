@@ -1,0 +1,507 @@
+/* IMPORT FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap');
+
+/* ==========================================================
+ * 1. تعريف هوية الألوان (الموحدة للموقع)
+ * ========================================================== */
+:root {
+    --primary-dark: #004D40;
+    --action-green: #00897B;
+    --accent-gold: #FFD700;
+    --light-section-bg: #E0F7FA;
+    --card-bg: #FFFFFF;
+    --text-color-dark: #333333;
+    --modal-overlay: rgba(0, 0, 0, 0.7);
+}
+
+/* ==========================================================
+ * 2. الأنماط الأساسية (Reset & General)
+ * ========================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "Cairo", sans-serif;
+}
+
+body {
+    direction: rtl;
+    background-color: #F5F5F5;
+    min-height: 100vh;
+    line-height: 1.6;
+    color: var(--text-color-dark);
+}
+
+a {
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.section {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+.section-title {
+    color: var(--primary-dark);
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: 900;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+    text-align: center;
+    border-radius: 30px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+
+/* ==========================================================
+ * 3. HEADER & NAVIGATION (تنسيق ثابت وموحد)
+ * ========================================================== */
+.site-header {
+    background: var(--primary-dark);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #ffffff;
+    font-weight: 900;
+    font-size: 1.6rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo i {
+    color: var(--accent-gold);
+    font-size: 1.8rem;
+}
+
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.main-nav a {
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.main-nav a:hover,
+.main-nav .active {
+    background: var(--accent-gold);
+    color: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 3px 8px rgba(255, 215, 0, 0.5);
+}
+
+
+/* ==========================================================
+ * 4. FOOTER (تنسيق ثابت وموحد)
+ * ========================================================== */
+footer {
+    background: var(--primary-dark);
+    color: #fff;
+    padding: 40px 20px 20px;
+    margin-top: 60px;
+    border-top: 5px solid var(--action-green);
+    text-align: right;
+}
+
+.footer-links-grid {
+    max-width: 1200px;
+    margin: 0 auto 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-col h3 {
+    color: var(--accent-gold);
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li a {
+    color: #ccc;
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.footer-col ul li a:hover {
+    color: var(--action-green);
+    transform: translateX(-5px);
+}
+
+.social-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.social-links li a {
+    color: #fff;
+    font-size: 1.1rem;
+}
+
+.social-links li a span {
+    margin-left: 5px;
+}
+
+.social-links li a:hover {
+    color: var(--accent-gold);
+}
+
+.footer-text {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+
+/* ==========================================================
+ * 5. الأنماط الخاصة بصفحة مختبر العمل (Hero, Cards, Modal)
+ * ========================================================== */
+
+/* Hero Section */
+.action-hero {
+    background-color: var(--light-section-bg);
+    padding: 80px 5%;
+    max-width: 1200px;
+    margin: 40px auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 60%;
+    /* 🛠️ التعديل هنا: توسيط النص والأزرار */
+    text-align: center;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 300px;
+
+
+}
+
+.action-hero h1 {
+    color: var(--primary-dark);
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.btn-discover {
+    background-color: var(--action-green);
+    color: white;
+}
+
+.btn-discover:hover {
+    background-color: var(--primary-dark);
+}
+
+.hero-image {
+    position: absolute;
+    height: 100%;
+    right: 0;
+    top: 0;
+    opacity: 0.6;
+    object-fit: cover;
+    mix-blend-mode: multiply;
+}
+
+
+/* Project Cards */
+.card {
+    background: var(--card-bg);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.card-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 4px solid var(--action-green);
+}
+
+.card-body {
+    padding: 15px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-body h3 {
+    color: var(--primary-dark);
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.card-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: var(--accent-gold);
+    color: var(--primary-dark);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: 700;
+    z-index: 5;
+    font-size: 0.85rem;
+}
+
+.btn-view-steps {
+    margin-top: auto;
+    background-color: var(--action-green);
+    color: white;
+    width: 100%;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.btn-view-steps:hover {
+    background-color: var(--primary-dark);
+}
+
+
+/* CTA Section */
+.cta-section {
+    background: linear-gradient(90deg, var(--action-green), var(--primary-dark));
+    color: white;
+    max-width: 1200px;
+    margin: 60px auto;
+    border-radius: 15px;
+    text-align: center;
+    padding: 60px 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.cta-section h2 {
+    color: var(--accent-gold);
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.cta-btn {
+    background-color: var(--accent-gold);
+    color: var(--primary-dark);
+    margin-top: 20px;
+}
+
+.cta-btn:hover {
+    background-color: #fff;
+}
+
+
+/* MODAL (الشاشة المنبثقة) */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: var(--modal-overlay);
+    padding-top: 50px;
+}
+
+.modal-content {
+    background-color: var(--card-bg);
+    margin: 5% auto;
+    padding: 30px;
+    border: 1px solid var(--action-green);
+    width: 80%;
+    max-width: 600px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    position: relative;
+    animation: fadeInDown 0.5s;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.close-btn {
+    color: var(--primary-dark);
+    float: left;
+    font-size: 35px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: red;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.modal-content h3 {
+    color: var(--action-green);
+    margin-bottom: 10px;
+    font-size: 1.8rem;
+}
+
+.modal-badge-display {
+    color: #666;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+#modal-badge {
+    color: var(--primary-dark);
+    font-weight: 700;
+    background-color: var(--accent-gold);
+    padding: 3px 8px;
+    border-radius: 5px;
+}
+
+.modal-content h4 {
+    color: var(--primary-dark);
+    margin-top: 20px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid var(--light-section-bg);
+    padding-bottom: 5px;
+}
+
+#modal-steps li {
+    background-color: var(--light-section-bg);
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    color: var(--text-color-dark);
+    font-weight: 600;
+}
+
+#modal-steps li i {
+    color: var(--action-green);
+    margin-left: 5px;
+}
+
+.btn-share-project {
+    /* استخدم تنسيقاً بارزاً ومختلفاً قليلاً للتشجيع على المشاركة */
+    background-color: var(--accent-gold);
+    color: var(--primary-dark);
+    margin-top: 25px;
+    width: 100%;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 1.1rem;
+    display: block;
+    /* لضمان أن الـ A يملأ العرض */
+}
+
+.btn-share-project:hover {
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* ==========================================================
+ * 8. Responsive Adjustments
+ * ========================================================== */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .main-nav {
+        justify-content: center;
+    }
+
+    .action-hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 5%;
+    }
+
+    .hero-content {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .hero-image {
+        display: none;
+    }
+
+    .footer-links-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-col {
+        text-align: center;
+    }
+
+    .modal-content {
+        width: 95%;
+        margin: 10% auto;
+    }
+}

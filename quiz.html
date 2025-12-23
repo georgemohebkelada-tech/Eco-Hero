@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏆 اختبار بطل البيئة - EcoHero Quiz</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Saira:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/quiz.css"> 
+</head>
+
+<body id="main-body">
+
+    <header class="site-header">
+        <nav class="navbar"> 
+            <div class="logo">
+                <i class="fa-solid fa-leaf"></i> 
+                <span>EcoHero</span>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html">الرئيسية</a>
+                <a href="learn.html">التعلم</a>
+                <a href="Action-lab.html">مختبر العمل</a>
+                <a href="quiz.html" class="active">الاختبار</a>
+                <a href="Challenges.html">التحديات البيئية</a>
+            </nav>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-quiz">
+            <h1 class="hero-title">اختبر معلوماتك مع EcoHero! 🌱</h1>
+            <p class="hero-text">هل أنت جاهز لتصبح بطل البيئة الحقيقي؟ جاوب على الأسئلة واكتشف مستوى قوتك!</p>
+            
+            <div id="eco-bubble"><i class="ri-lightbulb-fill"></i> لنجعل كوكبنا أخضر! </div>
+        </section>
+
+        <section class="quiz-questions-section">
+            <h2 class="section-title">ابدأ الاختبار الآن!</h2>
+            
+            <form id="quiz-form">
+                <ul class="quiz-questions">
+                    <p style="text-align: center;">... جاري تحميل الأسئلة ...</p>
+                </ul>
+            </form>
+
+            <section class="quiz-submit">
+                <button class="submit-quiz">أرسل إجابتك <i class="ri-send-plane-fill"></i></button>
+            </section>
+        </section>
+
+
+        <section class="quiz-feedback" style="display: none;">
+            <h2 class="section-title">نتيجتك النهائية! 🏆</h2>
+            <p class="quiz-result"></p>
+            
+            <div class="feedback-content">
+                <h3 class="feedback-title"></h3>
+                <p class="feedback-text"></p>
+
+                <div class="feedback-actions">
+                    <a class="cta-btn btn-primary" href="Action-lab.html">اذهب لمختبر العمل</a>
+                    <a class="cta-btn btn-secondary" href="games.html">ابدأ اللعب الآن 🕹️</a>
+                </div>
+            </div>
+        </section>
+        
+        
+        <section class="cta-quiz cta" style="display: none;">
+            <h2 class="cta-title">هل ترغب بتطبيق ما تعلمته؟</h2>
+            <p class="cta-text">انتقل الآن إلى معامل الأنشطة أو صفحة الألعاب لاختبار قدراتك البيئية!</p>
+            
+            <div class="cta-buttons-quiz">
+                 <a class="btn-action-lab cta-btn btn-primary" href="action-lab.html">ابدأ الأنشطة الآن <i class="ri-leaf-line"></i></a>
+                 <a class="btn-action-lab cta-btn btn-secondary" href="games.html">انطلق للألعاب 🚀</a>
+            </div>
+        </section>
+
+    </main>
+
+    <div class="floating-bubble">💡 هل تعلم؟ توفير الكهرباء يقلل من تلوث الهواء!</div>
+
+
+    <footer>
+        <div class="footer-links-grid">
+            <div class="footer-col">
+                <h3>استكشف</h3>
+                <ul>
+                    <li><a href="games.html">الألعاب البيئية</a></li>
+                    <li><a href="gallery.html">معرض المشاريع</a></li>
+                    <li><a href="Tips-Habits.html">نصائح وعادات</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>المزيد</h3>
+                <ul>
+                    <li><a href="blog.html">المدونة</a></li>
+                    <li><a href="resources.html">الموارد والمراجع</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                </ul>
+            </div>
+        </div>
+        <ul class="social-links">
+            <li><a href="#"><span>📘</span> Facebook</a></li>
+            <li><a href="#"><span>📸</span> Instagram</a></li>
+            <li><a href="#"><span>▶️</span> YouTube</a></li>
+        </ul>
+        <p class="footer-text">© 2025 EcoHero – بطل البيئة</p>
+    </footer>
+
+    <script src="../js/Quiz.js"></script> 
+</body>
+</html>

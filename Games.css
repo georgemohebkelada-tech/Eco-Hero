@@ -1,0 +1,658 @@
+/*
+=========================================================
+== Games.css: تنسيق صفحة الألعاب البيئية - الألوان الموحدة والتصميم الحديث ==
+=========================================================
+*/
+
+/* IMPORT FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap');
+/* تم تضمين أيقونات Remix Icon و Font Awesome بالفعل في HTML */
+
+
+/* ========================================================== */
+/* ========= FINAL UNIFIED ECO-PALETTE (الألوان الموحدة) ========= */
+:root {
+    --color-dark-primary: #004D40;
+    /* Primary Dark: أخضر زمردي داكن */
+    --color-action-green: #00897B;
+    /* Action Green: أخضر بحري ساطع (الأزرار، التمييز) */
+    --color-accent-gold: #FFD700;
+    /* Accent Gold: ذهبي نقي (العناوين، الحدود) */
+    --color-light-bg: #E0F7FA;
+    /* Light Section Background: سماوي فاتح جداً */
+    --color-text-light: #fff;
+    --color-text-dark: #2C3E50;
+    --color-shadow-light: rgba(0, 0, 0, 0.15);
+    --color-shadow-dark: rgba(0, 0, 0, 0.4);
+}
+
+/* ========================================================== */
+
+/* RESET & BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Cairo", sans-serif;
+    /* خلفية متدرجة متحركة */
+    background: linear-gradient(135deg, #0a3d62, #079992, #38ada9, #78e08f);
+    background-size: 400% 400%;
+    animation: bgMove 10s infinite alternate;
+    color: var(--color-text-light);
+    direction: rtl;
+    min-height: 100vh;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Cairo", sans-serif;
+    font-weight: 900;
+}
+
+a {
+    text-decoration: none;
+}
+
+@keyframes bgMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 100% 50%;
+    }
+}
+
+.section-title {
+    text-align: center;
+    font-size: 38px;
+    color: var(--color-accent-gold);
+    margin: 70px 0 40px;
+    text-shadow: 2px 2px 5px var(--color-shadow-dark);
+}
+
+/* ---------------------------------------------------- */
+/* ================= 1. HEADER & NAVIGATION ================= */
+/* ---------------------------------------------------- */
+.site-header {
+    background: var(--color-dark-primary);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px var(--color-shadow-dark);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+.logo {
+    font-size: 1.6rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--color-text-light);
+    flex-shrink: 0;
+    font-weight: 900;
+}
+
+.logo i {
+    color: var(--color-accent-gold);
+    font-size: 1.8rem;
+}
+
+.main-nav {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 20px;
+}
+
+.main-nav a {
+    color: var(--color-text-light);
+    padding: 6px 12px;
+    font-size: 1.05rem;
+    border-radius: 8px;
+    transition: 0.4s ease;
+    font-weight: 700;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    background: var(--color-accent-gold);
+    color: var(--color-dark-primary);
+    transform: translateY(-2px);
+    box-shadow: 0 3px 8px rgba(255, 215, 0, 0.5);
+}
+
+/* ---------------------------------------------------- */
+/* ================= 2. HERO SECTION ================= */
+/* ---------------------------------------------------- */
+.hero-games {
+    background: var(--color-light-bg);
+    color: var(--color-dark-primary);
+    text-align: center;
+    padding: 80px 25px 40px;
+    box-shadow: 0 6px 20px var(--color-shadow-light);
+    border-radius: 0 0 40px 40px;
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-bottom: 50px;
+    overflow: hidden;
+}
+
+.hero-games .hero-title {
+    font-size: 44px;
+    margin-bottom: 15px;
+    color: var(--color-dark-primary);
+}
+
+.hero-games .eco-character {
+    width: 130px;
+    position: absolute;
+    bottom: 0;
+    left: 10%;
+    transform: translateY(20px);
+    filter: drop-shadow(2px 2px 5px var(--color-shadow-light));
+}
+
+#eco-bubble {
+    background-color: white;
+    border: 3px solid var(--color-accent-gold);
+    color: var(--color-dark-primary);
+    padding: 10px 18px;
+    border-radius: 25px;
+    position: absolute;
+    bottom: 150px;
+    left: 15%;
+    font-size: 16px;
+    font-weight: 700;
+    box-shadow: 0 4px 6px var(--color-shadow-light);
+    z-index: 10;
+}
+
+/* ---------------------------------------------------- */
+/* ================= 3. GAMES GRID ================= */
+/* ---------------------------------------------------- */
+.games-list {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 25px 50px;
+}
+
+.games-grid {
+    display: flex;
+    /* تم التغيير إلى فليكس لتسهيل توسيط البطاقة الواحدة */
+    justify-content: center;
+    gap: 30px;
+}
+
+.game-card {
+    background: var(--color-light-bg);
+    color: var(--color-text-dark);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 15px var(--color-shadow-light);
+    transition: 0.4s;
+    border-top: 6px solid var(--color-action-green);
+    display: flex;
+    flex-direction: column;
+}
+
+.game-card:hover {
+    transform: translateY(-5px) scale(1.01);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.25);
+}
+
+.game-card .game-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.game-title {
+    font-size: 24px;
+    color: var(--color-dark-primary);
+    margin-bottom: 8px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.game-desc {
+    font-size: 15px;
+    color: var(--color-text-dark);
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+/* تنسيق التاغات */
+.tag-new,
+.tag-popular {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-right: 5px;
+    flex-shrink: 0;
+}
+
+.tag-new {
+    background: #FF5722;
+    color: var(--color-text-light);
+}
+
+.tag-popular {
+    background: var(--color-accent-gold);
+    color: var(--color-dark-primary);
+}
+
+/* أزرار البدء واللعب */
+.btn-start-game,
+.btn-play {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background: var(--color-action-green);
+    color: var(--color-text-light);
+    border: none;
+    border-radius: 30px;
+    text-align: center;
+    font-weight: 700;
+    transition: 0.3s;
+    cursor: pointer;
+    box-shadow: 0 2px 4px var(--color-shadow-dark);
+}
+
+.btn-start-game:hover,
+.btn-play:hover {
+    background: var(--color-dark-primary);
+    transform: translateY(-2px);
+}
+
+.btn-start-game i,
+.btn-play i {
+    font-size: 1.2rem;
+}
+
+/* ---------------------------------------------------- */
+/* ================= 4. ACTIVE GAME AREA (منطقة اللعب النشطة) ================= */
+/* ---------------------------------------------------- */
+.game-play-area {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    border: 2px solid var(--color-action-green);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.game-heading-active {
+    color: var(--color-accent-gold);
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    border-bottom: 3px dashed var(--color-dark-primary);
+    padding-bottom: 10px;
+}
+
+.game-content-simple {
+    padding: 15px;
+    background: var(--color-dark-primary);
+    border-radius: 10px;
+}
+
+.game-content-simple p {
+    font-size: 1.1rem;
+    color: var(--color-light-bg);
+    margin-bottom: 15px;
+}
+
+/* لوحة النقاط والأخطاء */
+.score-display {
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 700;
+    padding: 10px;
+    background: #FFECB3;
+    color: var(--color-dark-primary);
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.score-display span {
+    font-weight: 900;
+    margin: 0 5px;
+}
+
+#recycle-score {
+    color: var(--color-action-green) !important;
+}
+
+#recycle-misses {
+    color: #E53935 !important;
+}
+
+
+/* المنطقة التي تظهر فيها النفايات */
+#recycling-zone {
+    height: 150px;
+    background: #E8F5E9;
+    border: 1px solid var(--color-action-green);
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* تنسيق العنصر المتساقط / المطلوب فرزه */
+#current-item-display {
+    font-size: 28px;
+    /* حجم أكبر للعنصر */
+    font-weight: 700;
+    color: white;
+    /* اللون الافتراضي سيتم تجاوزه بالجافاسكريبت */
+    padding: 12px 25px;
+    border-radius: 25px;
+    background: #FFECB3;
+    transition: all 0.2s ease-out;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+    min-width: 250px;
+    text-align: center;
+}
+
+/* تنسيق صناديق إعادة التدوير التفاعلية */
+.recycling-boxes {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.box {
+    cursor: pointer;
+    transition: 0.2s;
+    flex-grow: 1;
+    background: #CFD8DC;
+    color: var(--color-text-dark);
+    padding: 15px 10px;
+    border-radius: 8px;
+    font-weight: 700;
+    text-align: center;
+    border: 3px solid transparent;
+}
+
+/* تمييز الأنواع للوضوح */
+.box.plastic {
+    background: #BBDEFB;
+    color: #1565C0;
+    border-color: #1565C0;
+}
+
+.box.paper {
+    background: #FFF8E1;
+    color: #FF6F00;
+    border-color: #FF6F00;
+}
+
+.box.glass {
+    background: #C8E6C9;
+    color: #388E3C;
+    border-color: #388E3C;
+}
+
+.box:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* زر إنهاء اللعب */
+.btn-stop-game {
+    font-family: "Cairo", sans-serif;
+    display: block;
+    width: 50%;
+    margin: 20px auto 0;
+    padding: 10px 20px;
+    background: #E53935;
+    color: var(--color-text-light);
+    border: none;
+    border-radius: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-stop-game:hover {
+    background: #D32F2F;
+}
+
+/* ---------------------------------------------------- */
+/* ================= 5. SCORES / LEADERBOARD ================= */
+/* ---------------------------------------------------- */
+.game-scores {
+    max-width: 1000px;
+    margin: 0 auto 70px;
+    padding: 0 25px;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+.scores-table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: var(--color-light-bg);
+    color: var(--color-dark-primary);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px var(--color-shadow-light);
+}
+
+.scores-table thead tr {
+    background: var(--color-dark-primary);
+    color: var(--color-text-light);
+}
+
+.scores-table th {
+    padding: 15px;
+    font-weight: 900;
+    font-size: 1.1rem;
+    text-align: right;
+}
+
+.scores-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #CFD8DC;
+    text-align: right;
+    font-weight: 600;
+}
+
+.scores-table tr:nth-child(even) {
+    background-color: #F5F5F5;
+}
+
+.scores-table tr:hover {
+    background-color: #E8F5E9;
+}
+
+.scores-table td:first-child {
+    font-weight: 900;
+    background: #DCEDC8;
+    color: var(--color-action-green);
+}
+
+/* ---------------------------------------------------- */
+/* ================= 6. CTA & FOOTER ================= */
+/* ---------------------------------------------------- */
+.cta-games.cta {
+    max-width: 1200px;
+    margin: 60px auto;
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(90deg, var(--color-action-green), var(--color-dark-primary));
+    color: var(--color-text-light);
+    border-radius: 20px;
+    box-shadow: 0 4px 15px var(--color-shadow-dark);
+}
+
+.btn-action-lab {
+    background: var(--color-accent-gold);
+    color: var(--color-dark-primary);
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    transition: 0.4s;
+    font-weight: 700;
+    box-shadow: 0 4px 6px var(--color-shadow-light);
+}
+
+.btn-action-lab:hover {
+    background: var(--color-text-light);
+    transform: scale(1.05);
+}
+
+footer {
+    background: var(--color-dark-primary);
+    color: var(--color-text-light);
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 60px;
+}
+
+.footer-links-grid {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-bottom: 20px;
+}
+
+.footer-col h3 {
+    color: var(--color-accent-gold);
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li a {
+    color: var(--color-text-light);
+    opacity: 0.8;
+    line-height: 2;
+    transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+    opacity: 1;
+    color: var(--color-accent-gold);
+}
+
+.social-links {
+    list-style: none;
+    padding: 10px 0 20px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.social-links a {
+    color: var(--color-text-light);
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--color-accent-gold);
+}
+
+.footer-text {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 15px;
+    margin-top: 15px;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .main-nav {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-games {
+        padding-top: 60px;
+    }
+
+    .hero-games .hero-title {
+        font-size: 36px;
+    }
+
+    .hero-games .eco-character {
+        display: none;
+        /* إخفاء الشخصية في الشاشات الصغيرة لتوفير المساحة */
+    }
+
+    #eco-bubble {
+        position: static;
+        margin: 20px auto;
+        width: 80%;
+    }
+
+    .games-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-links-grid {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .scores-table th,
+    .scores-table td {
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+}

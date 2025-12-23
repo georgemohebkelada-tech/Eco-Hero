@@ -1,0 +1,684 @@
+/* ==========================================================
+   Import Fonts (الخطوط المعتمدة)
+   ========================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Saira:wght@400;700;900&display=swap');
+@import url('https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css');
+
+/* ==========================================================
+      1. Base Styles & Variables (الأنماط الأساسية والمتغيرات)
+      ========================================================== */
+:root {
+    --primary-dark: #004D40;
+    /* أخضر غامق - للخلفيات الرئيسية والنصوص */
+    --action-green: #4CAF50;
+    /* أخضر ساطع - للأزرار والتفاعل */
+    --accent-gold: #FFD700;
+    /* ذهبي - للعناوين والتأكيد */
+    --background-light-green: #E8F5E9;
+    /* **جديد: أخضر نعناعي فاتح جداً** */
+    --card-bg: #FFFFFF;
+    --text-color-dark: #333333;
+    --shadow-light: rgba(0, 0, 0, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Cairo", sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    direction: rtl;
+    background-color: #F1F8E9;
+    /* **جديد: خلفية فاتحة مريحة بيئياً** */
+    color: var(--text-color-dark);
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ------------------------------
+       SECTION TITLES (الموحد)
+   ------------------------------ */
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--primary-dark);
+    margin: 60px 0 30px;
+    font-weight: 900;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: var(--accent-gold);
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* ==========================================================
+      2. Header & Footer (تنسيقات موحدة ومبسطة)
+      ========================================================== */
+
+.site-header {
+    background: var(--primary-dark);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px var(--shadow-light);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #ffffff;
+    font-weight: 900;
+    font-size: 1.6rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo i {
+    color: var(--accent-gold);
+    font-size: 1.8rem;
+}
+
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.main-nav a {
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.main-nav a:hover,
+.main-nav .active {
+    background: var(--action-green);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 3px 8px rgba(76, 175, 80, 0.5);
+}
+
+/* --- Footer --- */
+footer {
+    background: var(--primary-dark);
+    color: #fff;
+    padding: 40px 20px 20px;
+    margin-top: 60px;
+}
+
+.footer-links-grid {
+    max-width: 1200px;
+    margin: 0 auto 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-col h3 {
+    color: var(--accent-gold);
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li a {
+    color: #ccc;
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.social-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.footer-text {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+/* ==========================================================
+      3. HERO Section (المنطقة الترحيبية)
+      ========================================================== */
+
+.hero-blog {
+    background: linear-gradient(135deg, var(--primary-dark) 0%, var(--action-green) 100%);
+    color: #fff;
+    padding: 60px 20px 40px;
+    text-align: center;
+    border-radius: 15px;
+    margin-top: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-title {
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: var(--accent-gold);
+    margin-bottom: 15px;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.4);
+}
+
+.hero-text {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    max-width: 800px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.hero-content-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.eco-character {
+    width: 150px;
+    height: auto;
+    animation: floating 4s ease-in-out infinite;
+}
+
+@keyframes floating {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.btn-discover {
+    background: var(--accent-gold);
+    color: var(--primary-dark);
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: all 0.3s;
+    box-shadow: 0 4px 10px rgba(255, 215, 0, 0.4);
+    display: inline-block;
+}
+
+.btn-discover:hover {
+    background: #fff;
+    transform: scale(1.05);
+}
+
+#eco-bubble {
+    background: rgba(255, 255, 255, 0.15);
+    color: var(--accent-gold);
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: 700;
+    margin-top: 30px;
+    display: inline-block;
+}
+
+/* ==========================================================
+      4. Featured Article (المقال المميز)
+      ========================================================== */
+.featured-article {
+    background-color: var(--card-bg);
+    border-radius: 15px;
+    margin-top: 40px;
+    box-shadow: 0 4px 15px var(--shadow-light);
+    overflow: hidden;
+    padding: 20px;
+    color: var(--text-color-dark);
+}
+
+.article-content {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.featured-img {
+    width: 40%;
+    min-width: 250px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.featured-info {
+    flex-grow: 1;
+}
+
+.featured-title {
+    text-align: right;
+    margin: 0 0 10px;
+    font-size: 2rem;
+    color: var(--primary-dark);
+}
+
+.featured-title::after {
+    margin-right: 0;
+}
+
+/* تنسيق الـ Meta Data للمقال المميز */
+.featured-meta {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    padding: 8px 15px;
+    background-color: var(--background-light-green);
+    /* **محدث** */
+    border-radius: 8px;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.95rem;
+    color: var(--primary-dark);
+}
+
+.featured-meta span i {
+    margin-left: 5px;
+    color: var(--action-green);
+}
+
+.featured-meta .meta-category {
+    font-weight: 700;
+    color: var(--action-green);
+    border-bottom: 2px solid var(--action-green);
+}
+
+.featured-excerpt {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.btn-read-more {
+    background: var(--action-green);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: 700;
+    display: inline-block;
+}
+
+.btn-read-more:hover {
+    background: var(--primary-dark);
+}
+
+/* ==========================================================
+      5. Filters (الفلاتر)
+      ========================================================== */
+
+.blog-filters {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.filters-list {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px 0;
+    background-color: var(--background-light-green);
+    /* **محدث** */
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+.filter-item {
+    background: #fff;
+    color: var(--primary-dark);
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 2px solid var(--background-light-green);
+    /* **محدث** */
+}
+
+.filter-item:hover {
+    background: var(--accent-gold);
+    color: var(--primary-dark);
+    border-color: var(--accent-gold);
+}
+
+.filter-item.active {
+    background: var(--action-green);
+    color: #fff;
+    border-color: var(--primary-dark);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* ==========================================================
+      6. Blog Posts Grid (شبكة المقالات)
+      ========================================================== */
+.blog-posts {
+    padding-bottom: 40px;
+}
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.blog-card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px var(--shadow-light);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.blog-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* تنسيق الـ Meta Data داخل البطاقة */
+.blog-card .post-meta {
+    padding: 10px 15px 5px;
+    font-size: 0.85rem;
+    color: #888;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.blog-card .post-meta span i {
+    margin-left: 5px;
+    color: var(--action-green);
+}
+
+.blog-card .meta-category {
+    font-weight: 700;
+    color: var(--primary-dark);
+}
+
+
+.blog-card .blog-title {
+    font-size: 1.3rem;
+    color: var(--primary-dark);
+    padding: 5px 15px 10px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.blog-card .blog-excerpt {
+    padding: 0 15px 15px;
+    font-size: 1rem;
+    line-height: 1.6;
+    flex-grow: 1;
+    /* لتساوي طول البطاقات */
+    color: #555;
+}
+
+.blog-card .btn-read-more {
+    display: block;
+    text-align: center;
+    background: var(--accent-gold);
+    color: var(--primary-dark);
+    margin: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.blog-card .btn-read-more:hover {
+    background: var(--action-green);
+    color: #fff;
+}
+
+/* ==========================================================
+      7. Call to Action (CTA)
+      ========================================================== */
+
+.cta-blog {
+    text-align: center;
+    margin: 50px auto;
+    padding: 60px 20px;
+    background: linear-gradient(90deg, var(--action-green), var(--primary-dark));
+    color: #fff;
+    border-radius: 15px;
+    max-width: 900px;
+}
+
+.cta-title {
+    font-size: 2rem;
+    color: var(--accent-gold);
+}
+
+.cta-text {
+    margin: 10px 0 25px;
+    font-size: 1.2rem;
+    color: #E0F7FA;
+}
+
+.btn-submit-post {
+    background: var(--accent-gold);
+    padding: 15px 35px;
+    border-radius: 30px;
+    color: var(--primary-dark);
+    font-weight: 900;
+    font-size: 1.2rem;
+    display: inline-block;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.btn-submit-post:hover {
+    background: #fff;
+    transform: translateY(-3px);
+}
+
+/* ==========================================================
+      8. Article Modal (النموذج عرض المقال المنبثق)
+      ========================================================== */
+
+.article-modal {
+    display: none;
+    /* مخفي بشكل افتراضي */
+    position: fixed;
+    z-index: 2000;
+    /* فوق كل شيء */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.8);
+    padding-top: 50px;
+}
+
+.modal-content {
+    background-color: var(--card-bg);
+    margin: 5% auto;
+    padding: 20px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 800px;
+    position: relative;
+    box-shadow: 0 8px 30px rgba(255, 215, 0, 0.5);
+    animation-name: animatetop;
+    animation-duration: 0.4s;
+}
+
+@keyframes animatetop {
+    from {
+        top: -300px;
+        opacity: 0
+    }
+
+    to {
+        top: 0;
+        opacity: 1
+    }
+}
+
+.close-btn {
+    color: var(--primary-dark);
+    float: left;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: #E53935;
+    text-decoration: none;
+}
+
+.modal-body {
+    padding: 20px 0;
+    text-align: right;
+    color: var(--text-color-dark);
+}
+
+.modal-title {
+    color: var(--action-green);
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.modal-img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.modal-full-text {
+    line-height: 1.8;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.btn-modal-action {
+    background: var(--primary-dark);
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: 700;
+    display: inline-block;
+}
+
+.btn-modal-action:hover {
+    background: var(--action-green);
+}
+
+/* ==========================================================
+      9. Responsive Adjustments (التجاوب)
+      ========================================================== */
+@media (max-width: 992px) {
+
+    /* تعديل المقال المميز */
+    .featured-article .article-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .featured-img {
+        width: 100%;
+        max-width: 400px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .featured-title {
+        text-align: center;
+    }
+
+    .featured-title::after {
+        margin: 10px auto 0;
+    }
+
+    .featured-meta {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-nav {
+        justify-content: center;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .filters-list {
+        justify-content: space-around;
+        padding: 10px;
+    }
+
+    .filter-item {
+        padding: 6px 12px;
+        font-size: 0.9rem;
+    }
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+}

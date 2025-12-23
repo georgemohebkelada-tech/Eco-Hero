@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoHero – بطل البيئة | صفحة التعلم</title>
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/learn.css"> 
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar"> 
+            <div class="logo">
+                <i class="fa-solid fa-leaf"></i> 
+                <span>EcoHero</span>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html">الرئيسية</a>
+                <a href="learn.html" class="active">التعلم</a>
+                <a href="Action-lab.html">مختبر العمل</a>
+                <a href="quiz.html">الاختبار</a>
+                <a href="Challenges.html">التحديات البيئية</a>
+            </nav>
+        </nav>
+    </header>
+
+    <section class="hero-learn">
+        <h1 class="fade-in">تعلم، اكتشف، وشارك! 📚</h1>
+        <p class="fade-in delay">
+            مكتبة EcoHero المعرفية هي بوابتك لعالم البيئة: دروس، تحديات، وحقائق مدهشة.
+        </p>
+    </section>
+
+    <h2 class="section-title">الوحدات التعليمية الأساسية</h2>
+    <section class="learning-modules">
+        
+        <div class="module-card slide-up" data-lesson-id="water-save">
+            <div class="card-image">
+                <img src="../img/water-save.jpg" alt="دورة المياه" loading="lazy">
+            </div>
+            <div class="card-content">
+                <i class="ri-drop-fill module-icon"></i>
+                <h3>دورة المياه والتوفير</h3>
+                <p>تعلم كيف تعمل دورة المياه، وأهمية كل قطرة، وطرق بسيطة لترشيد الاستهلاك في المنزل.</p>
+                <a href="#" class="card-link">ابدأ الدرس <i class="ri-arrow-left-line"></i></a>
+            </div>
+        </div>
+
+        <div class="module-card slide-up delay" data-lesson-id="recycling">
+            <div class="card-image">
+                <img src="../img/recycle,,.png" alt="إعادة التدوير" loading="lazy">
+            </div>
+            <div class="card-content">
+                <i class="ri-recycle-fill module-icon"></i>
+                <h3>قواعد إعادة التدوير الثلاثة</h3>
+                <p>اكتشف كيف يمكن لـ 3Rs (Reduce, Reuse, Recycle) أن تغير كوكبنا، وكيف تفرز النفايات بطريقة صحيحة.</p>
+                <a href="#" class="card-link">ابدأ الدرس <i class="ri-arrow-left-line"></i></a>
+            </div>
+        </div>
+
+        <div class="module-card slide-up delay2" data-lesson-id="plants-role">
+            <div class="card-image">
+                <img src="../img/plant cycle.webp" alt="النباتات والبيئة" loading="lazy">
+            </div>
+            <div class="card-content">
+                <i class="ri-plant-fill module-icon"></i>
+                <h3>دور النباتات والبيئة</h3>
+                <p>فهم العلاقة بين النباتات والحيوانات والإنسان، وكيفية حماية موائلنا الطبيعية.</p>
+                <a href="#" class="card-link">ابدأ الدرس <i class="ri-arrow-left-line"></i></a>
+            </div>
+        </div>
+        
+        <div class="module-card slide-up delay3" data-lesson-id="clean-energy">
+            <div class="card-image">
+                <img src="../img/green energy.webp" alt="الطاقة النظيفة" loading="lazy">
+            </div>
+            <div class="card-content">
+                <i class="ri-sun-fill module-icon"></i>
+                <h3>الطاقة النظيفة والتلوث الهوائي</h3>
+                <p>تعرف على مصادر الطاقة المتجددة وكيف يمكننا التنفس بعمق في مدننا.</p>
+                <a href="#" class="card-link">ابدأ الدرس <i class="ri-arrow-left-line"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta cta-double-buttons">
+        <h2>هل أنت مستعد لتقييم معلوماتك؟</h2>
+        <p>بعد التعلم، اختبر نفسك في قسم الاختبارات، أو انطلق إلى صفحة الألعاب للمزيد من المتعة.</p>
+        <div class="cta-buttons">
+            <a href="quiz.html" class="cta-btn btn-primary">اذهب إلى الاختبارات</a>
+            <a href="games.html" class="cta-btn btn-secondary">اذهب إلى الألعاب</a>
+        </div>
+    </section>
+
+    <div id="lessonModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 id="modalTitle">عنوان الدرس</h2>
+            
+            <div class="video-placeholder">
+                <iframe id="modalVideo" src="" style="width:100%; height:100%; 
+                position:absolute; left:0px; top:0px; overflow:hidden; 
+                border:none;" allowfullscreen title="Dailymotion Video Player"
+                allow="web-share">
+                </iframe>
+            </div>
+            
+            <p id="modalDescription">هذا هو وصف مختصر للدرس، يليه الفيديو التعليمي.</p>
+            
+            <div class="modal-cta-buttons"> 
+                <a href="quiz.html" class="cta-btn modal-quiz-btn">اذهب لتقييم معلوماتك</a>
+                <a href="games.html" class="cta-btn modal-games-btn">ابدأ اللعب الآن 🕹️</a>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="footer-links-grid">
+            <div class="footer-col">
+                <h3>استكشف</h3>
+                <ul>
+                    <li><a href="games.html">الألعاب البيئية</a></li>
+                    <li><a href="gallery.html">معرض المشاريع</a></li>
+                    <li><a href="Tips-Habits.html">نصائح وعادات</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>المزيد</h3>
+                <ul>
+                    <li><a href="blog.html">المدونة</a></li>
+                    <li><a href="resources.html">الموارد والمراجع</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                </ul>
+            </div>
+        </div>
+        <ul class="social-links">
+            <li><a href="#"><span>📘</span> Facebook</a></li>
+            <li><a href="#"><span>📸</span> Instagram</a></li>
+            <li><a href="#"><span>▶️</span> YouTube</a></li>
+        </ul>
+        <p class="footer-text">© 2025 EcoHero – بطل البيئة</p>
+    </footer>
+
+    <script src="../js/learn.js"></script> 
+</body>
+</html>

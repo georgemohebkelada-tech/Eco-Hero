@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tips & Habits – نصائح وعادات</title>
+    <link rel="stylesheet" href="../css/Tips-Habits.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body id="main-body">
+
+    <header class="site-header">
+        <nav class="navbar"> 
+            <div class="logo">
+                <i class="fa-solid fa-leaf"></i> 
+                <span>EcoHero</span>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html">الرئيسية</a>
+                <a href="learn.html">التعلم</a>
+                <a href="Action-lab.html">مختبر العمل</a>
+                <a href="quiz.html">الاختبار</a>
+                <a href="Challenges.html">التحديات البيئية</a>
+                <a href="Tips-Habits.html" class="active"> نصائح وعادات</a>
+            </nav>
+        </nav>
+    </header>
+
+    <section class="hero-tips">
+        <h1 class="hero-title">نصائح وعادات صديقة للبيئة 🌿</h1>
+        <p class="hero-text">اكتشف الطرق البسيطة والممتعة لتجعل يومك صديقًا لكوكبنا. كل عادة صغيرة تصنع فرقًا كبيرًا!</p>
+
+        <img class="eco-character" src="../img/eco-character.png" alt="EcoHero Character">
+        
+        <div id="eco-bubble">هل تعلم أن خطوة واحدة بسيطة منك يمكن أن تحمي البيئة؟</div>
+    </section>
+
+    <section class="daily-tips">
+        <h2 class="section-title">✨ نصيحة اليوم ✨</h2>
+        
+        <div id="daily-tip-container" class="tip-card">
+            <p class="tip-text">أطفئ الأنوار عند خروجك من الغرفة، حتى لو لفترة قصيرة.</p>
+        </div>
+        
+        <button id="next-tip-btn" class="btn-action-refresh">
+            <i class="ri-refresh-line"></i> نصيحة أخرى
+        </button>
+    </section>
+    <section class="daily-tasks">
+        <h2 class="section-title">مهمات البطل اليومية 💪</h2>
+        
+        <p class="tracker-intro-text">
+            اختر المهمات التي قمت بإنجازها اليوم واضغط عليها لتسجيل نقطة البطل!
+            ستختفي المهام المنجزة وتعود غدًا لإنجاز جديد.
+        </p>
+        
+        <div id="tasks-container" class="tasks-grid">
+            
+            <div class="task-card" data-task-id="recycle">
+                <i class="ri-recycle-fill task-icon"></i>
+                <h3 class="task-title">فصل المهملات</h3>
+                <p class="task-desc">تأكد من فصل الورق والبلاستيك في سلتهم الخاصة اليوم.</p>
+                <button class="btn-task-complete">أنجزت المهمة!</button>
+            </div>
+
+            <div class="task-card" data-task-id="saveWater">
+                <i class="ri-water-flash-fill task-icon"></i>
+                <h3 class="task-title">توفير المياه</h3>
+                <p class="task-desc">تأكد من إغلاق الصنبور أثناء تنظيف الأسنان.</p>
+                <button class="btn-task-complete">أنجزت المهمة!</button>
+            </div>
+            
+            <div class="task-card" data-task-id="saveEnergy">
+                <i class="ri-lightbulb-fill task-icon"></i>
+                <h3 class="task-title">إطفاء الأنوار</h3>
+                <p class="task-desc">أطفئ نور أي غرفة تخرج منها اليوم.</p>
+                <button class="btn-task-complete">أنجزت المهمة!</button>
+            </div>
+
+        </div>
+    </section>
+    <section class="habit-quiz">
+        <h2 class="section-title">اختبر نفسك: هل أنت بطل العادات؟ 🤔</h2>
+        
+        <div id="quiz-container">
+            <div class="quiz-question" data-question-id="q1">
+                <h3>عندما تذهب للتسوق مع عائلتك، ماذا تفضل؟</h3>
+                <div class="options">
+                    <div class="option" data-feedback="good">أن تأخذ حقيبة قماش من المنزل</div>
+                    <div class="option" data-feedback="bad">أن تطلب أكياس بلاستيكية جديدة</div>
+                </div>
+                <div class="quiz-feedback-bubble" style="display:none;"></div>
+            </div>
+
+            <div class="quiz-question" data-question-id="q2">
+                <h3>ماذا تفعل بالورقة التي أخطأت فيها؟</h3>
+                <div class="options">
+                    <div class="option" data-feedback="bad">أرميها في سلة المهملات العادية</div>
+                    <div class="option" data-feedback="good">أضعها في صندوق إعادة تدوير الورق</div>
+                </div>
+                <div class="quiz-feedback-bubble" style="display:none;"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-tips cta">
+        <h2 class="cta-title">هل ترغب في تطبيق هذه العادات اليوم؟ 🚀</h2>
+        <p class="cta-text">ابدأ خطوتك الأولى نحو أن تصبح بطل بيئي حقيقي. لنجعل التغيير يبدأ بنا!</p>
+        <a class="btn-action-lab" href="Action-lab.html">ابدأ الأنشطة العملية الآن</a>
+    </section>
+
+    <footer>
+        <div class="footer-links-grid">
+            <div class="footer-col">
+                <h3>استكشف</h3>
+                <ul>
+                    <li><a href="games.html">الألعاب البيئية</a></li>
+                    <li><a href="gallery.html">معرض المشاريع</a></li>
+                    <li><a href="Tips-Habits.html">نصائح وعادات</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>المزيد</h3>
+                <ul>
+                    <li><a href="blog.html">المدونة</a></li>
+                    <li><a href="resources.html">الموارد والمراجع</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                </ul>
+            </div>
+        </div>
+        <ul class="social-links">
+            <li><a href="#"><span>📘</span> Facebook</a></li>
+            <li><a href="#"><span>📸</span> Instagram</a></li>
+            <li><a href="#"><span>▶️</span> YouTube</a></li>
+        </ul>
+        <p class="footer-text">© 2025 EcoHero – بطل البيئة</p>
+    </footer>
+    <script src="../js/Tips-Habits.js"></script>
+</body>
+</html>
